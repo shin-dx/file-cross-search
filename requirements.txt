@@ -1,0 +1,4 @@
+pymupdf
+pypdf
+openpyxl
+python-docx
